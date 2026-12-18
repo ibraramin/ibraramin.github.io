@@ -27,8 +27,12 @@ h3{font-size:23px;font-weight:600}
 .framebox{border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);background:#fff;margin:18px 0}
 .framebox .cap{font-family:'Caveat',cursive;font-size:21px;color:var(--blue);padding:8px 14px 0}
 .framebox iframe{width:100%;border:0;display:block;background:#fff}
-.strata-frame{height:560px}
-.perfpal-frame{height:640px}
+.strata-frame{height:780px}
+.perfpal-frame{height:820px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px 22px;margin:20px 0 6px;font-size:16.5px}
+.cta-row a{font-weight:600}
+.top a.hand{color:var(--blue);text-decoration:none}
+.top a.hand:hover{text-decoration:underline}
 .index{list-style:none}
 .index li{padding:7px 0;border-bottom:1px dotted #8a8574;font-size:16.5px}
 .index .pg{float:right;font-style:italic;color:#555}
@@ -37,7 +41,7 @@ table.facts td{border:1px solid var(--ink);padding:6px 12px;background:rgba(255,
 .foot{border-top:2px solid var(--ink);margin-top:60px;padding-top:14px;font-size:14px;color:#4c4a42}
 .foot .hand{font-size:21px;color:var(--blue)}
 @media(max-width:840px){.margin-note{display:none}}
-@media(max-width:680px){.entry{grid-template-columns:1fr}h1{font-size:34px}.strata-frame{height:480px}.perfpal-frame{height:520px}}
+@media(max-width:680px){.entry{grid-template-columns:1fr}h1{font-size:34px}.strata-frame{height:640px}.perfpal-frame{height:600px}}
 @media(min-width:1100px){
 .page{max-width:1220px;padding:38px 44px 80px}
 h1{font-size:52px}

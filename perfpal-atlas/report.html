@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Perfpal Atlas — schema 1.9</title>
+<title>PerfPal Atlas — schema 1.9</title>
 <style>
 :root{--paper:#f4f1ea;--ink:#202b35;--muted:#6f6a61;--rule:#d6d0c4;--card:#fffdf8;--accent:#7c2d12;--head:#ece8df;--zebra:#fbf9f4}
 :root{--font-body:16px;--font-ui-floor:13px}
@@ -80,11 +80,12 @@ footer{margin:1.5rem 0 .5rem}.kv{margin:1.25rem 0 1.75rem}
 .kv-badge.known{background:#f0fff4;border-color:#38a169;color:#22543d;margin-top:.2rem}
 @media print{.kv-row,.kv-brow{break-inside:avoid}}
 </style>
+<style>.transport{flex-wrap:nowrap}.transport-btn{flex:0 0 auto}#scrub{min-width:70px}</style>
 </head>
 <body data-report-width="auto">
 <header>
-<h1>Perfpal Atlas</h1>
-<p><span class="w">metrics schema 1.9</span><span class="t">schema_version 1.9</span> · perfpal 0.6.0 · 83 files · 1,761 functions · 1,598 findings (84 high-priority, 191 medium-priority, 1323 low-priority) · languages: js, python, rust</p>
+<h1>PerfPal Atlas</h1>
+<p><span class="w">metrics schema 1.9</span><span class="t">schema_version 1.9</span> · perfpal 0.6.0 · 83 files · 1,761 functions · 1,598 findings (84 high-priority, 191 medium-priority, 1,323 low-priority) · languages: js, python, rust</p>
 </header>
 <p class="answer-strip" data-atlas-answer="sim"><span class="w">Start here: <a href="findings-detail.html#finding-PERF-RS-ALLOC-001-Language-vlang-src-backend-mod-rs-262-9"><code>Language/vlang/src/backend/mod.rs:262</code></a> — Heap allocation inside loop (Rust). High priority, strong evidence, in function <code>supports_frames_beyond_the_direct_offset_range</code>.</span> <span class="t"><code>Language/vlang/src/backend/mod.rs:262 — Heap allocation inside loop (Rust) (HOT · HIGH · 1208 static cost units (v2) · 134× median · top 1% · production)</code></span> <span class="answer-caveat">Static inference — profile to confirm before changing code.</span></p>
 <section id="atlas-story" class="atlas-story" data-atlas-block="story" aria-labelledby="atlas-story-title">
@@ -1197,7 +1198,7 @@ body[data-report-width] #atlas-story .canvas-shell{width:clamp(85%,calc((100vh -
 <script id="atlas-story-script">
 /* Atlas run-story prototype (Track D, Session D1).
  *
- * Replays the shipped Atlas entry-flow map from Perfpal's atlas-layout.json
+ * Replays the shipped Atlas entry-flow map from PerfPal's atlas-layout.json
  * projection (`data-<case>.json`) as a deterministic, scrubbable,
  * static-inferred story.
  * No randomness, no wall-clock input beyond the animation clock, no network.
