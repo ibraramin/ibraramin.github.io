@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="384" viewBox="0 0 1100 384">
+<text x="40" y="56" font-family="monospace" font-size="13">…mponent 8: Language/vlang/tests</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 40.49 per KLOC · 4 files — profile to confirm</text>
+<g font-family="monospace" font-size="11">
+<rect x="40" y="104" width="170" height="30" fill="#d16666" stroke="#4a6fa5"/>
+<text x="49" y="123">…age/vlang/tests/backend_core.rs</text>
+<circle cx="194" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>18 candidate finding(s): 3 hot / 2 warn / 13 info; confidence 5 high / 0 medium / 13 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">18</text>
+<rect x="40" y="148" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="167">Language/vlang/tests/exec.rs</text>
+<circle cx="194" cy="153" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>19 candidate finding(s): 5 hot / 0 warn / 14 info; confidence 1 high / 4 medium / 14 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="155.5" font-family="monospace" font-size="7" fill="#1b1b1b">19</text>
+<rect x="40" y="192" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="211">Language/vlang/tests/frontend.rs</text>
+<circle cx="194" cy="197" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>27 candidate finding(s): 2 hot / 2 warn / 23 info; confidence 2 high / 3 medium / 22 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="199.5" font-family="monospace" font-size="7" fill="#1b1b1b">27</text>
+<rect x="40" y="236" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="49" y="255" fill="#ffffff">Language/vlang/tests/spark.rs</text>
+<circle cx="198" cy="241" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 1 hot / 0 warn / 8 info; confidence 2 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="204.5" y="243.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+</g>
+<text x="40" y="330" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="346" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="336" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="336" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="336" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="336" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="336" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="336" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="336" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="336" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="336" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="336" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="336" width="12" height="12" fill="#b30000"/>
+<text x="211" y="346" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="372" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

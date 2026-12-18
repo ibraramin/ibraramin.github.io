@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="340" viewBox="0 0 1130 340">
+<text x="40" y="56" font-family="monospace" font-size="13">Component 13: Language/vlang/src</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 27.22 per KLOC · 9 files — profile to confirm</text>
+<g stroke="#999999" stroke-width="1">
+<line x1="650" y1="163" x2="920" y2="119"/>
+<line x1="430" y1="119" x2="480" y2="163"/>
+<line x1="430" y1="119" x2="480" y2="119"/>
+<line x1="650" y1="207" x2="920" y2="119"/>
+<line x1="650" y1="207" x2="700" y2="119"/>
+<line x1="210" y1="119" x2="480" y2="163"/>
+<line x1="210" y1="119" x2="920" y2="119"/>
+<line x1="210" y1="119" x2="260" y2="119"/>
+<line x1="210" y1="119" x2="480" y2="207"/>
+<line x1="210" y1="119" x2="260" y2="163"/>
+<line x1="210" y1="119" x2="480" y2="119"/>
+<line x1="210" y1="119" x2="700" y2="119"/>
+<line x1="430" y1="163" x2="480" y2="163"/>
+<line x1="430" y1="163" x2="920" y2="119"/>
+<line x1="430" y1="163" x2="480" y2="207"/>
+<line x1="430" y1="163" x2="700" y2="119"/>
+<line x1="650" y1="119" x2="920" y2="119"/>
+<line x1="870" y1="119" x2="920" y2="119"/>
+</g>
+<g font-family="monospace" font-size="11">
+<rect x="480" y="148" width="170" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="489" y="167">Language/vlang/src/ast.rs</text>
+<rect x="920" y="104" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="929" y="123">Language/vlang/src/diag.rs</text>
+<circle cx="1085" cy="109" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>1 candidate finding(s): 0 hot / 1 warn / 0 info; confidence 0 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="260" y="104" width="170" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="269" y="123">Language/vlang/src/dump.rs</text>
+<circle cx="414" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>20 candidate finding(s): 6 hot / 5 warn / 9 info; confidence 9 high / 5 medium / 6 low — static candidates, profile to confirm</title></circle>
+<text x="420.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">20</text>
+<rect x="480" y="192" width="170" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="489" y="211">Language/vlang/src/lexer.rs</text>
+<circle cx="638" cy="197" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 0 hot / 4 warn / 5 info; confidence 4 high / 2 medium / 3 low — static candidates, profile to confirm</title></circle>
+<text x="644.5" y="199.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+<rect x="40" y="104" width="170" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="49" y="123">Language/vlang/src/lib.rs</text>
+<circle cx="194" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>11 candidate finding(s): 1 hot / 0 warn / 10 info; confidence 2 high / 0 medium / 9 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">11</text>
+<rect x="40" y="148" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="167">Language/vlang/src/main.rs</text>
+<circle cx="194" cy="153" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>10 candidate finding(s): 1 hot / 4 warn / 5 info; confidence 0 high / 5 medium / 5 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="155.5" font-family="monospace" font-size="7" fill="#1b1b1b">10</text>
+<rect x="260" y="148" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="269" y="167" fill="#ffffff">Language/vlang/src/parser.rs</text>
+<circle cx="414" cy="153" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>33 candidate finding(s): 2 hot / 4 warn / 27 info; confidence 11 high / 0 medium / 22 low — static candidates, profile to confirm</title></circle>
+<text x="420.5" y="155.5" font-family="monospace" font-size="7" fill="#1b1b1b">33</text>
+<rect x="480" y="104" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="489" y="123">Language/vlang/src/source.rs</text>
+<circle cx="638" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 1 hot / 0 warn / 4 info; confidence 4 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="644.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="700" y="104" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="709" y="123">Language/vlang/src/token.rs</text>
+<circle cx="858" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="2.2"><title>2 candidate finding(s): 1 hot / 1 warn / 0 info; confidence 2 high / 0 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="864.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+</g>
+<text x="40" y="286" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="302" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="292" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="292" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="292" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="292" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="292" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="292" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="292" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="292" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="292" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="292" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="292" width="12" height="12" fill="#b30000"/>
+<text x="211" y="302" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="328" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="252" viewBox="0 0 1100 252">
+<text x="40" y="56" font-family="monospace" font-size="13">… 19: Language/vasm/tests/common</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 10.53 per KLOC · 1 file — profile to confirm</text>
+<g font-family="monospace" font-size="11">
+<rect x="40" y="104" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="49" y="123" fill="#ffffff">…nguage/vasm/tests/common/mod.rs</text>
+<circle cx="205" cy="109" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 0 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+</g>
+<text x="40" y="198" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="214" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="204" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="204" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="204" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="204" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="204" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="204" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="204" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="204" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="204" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="204" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="204" width="12" height="12" fill="#b30000"/>
+<text x="211" y="214" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="240" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340">
+<text x="40" y="56" font-family="monospace" font-size="13">Component 7: Tools/vrun/tests</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 40.72 per KLOC · 3 files — profile to confirm</text>
+<g font-family="monospace" font-size="11">
+<rect x="40" y="104" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="49" y="123" fill="#ffffff">Tools/vrun/tests/cli.rs</text>
+<circle cx="194" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>19 candidate finding(s): 3 hot / 0 warn / 16 info; confidence 2 high / 1 medium / 16 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">19</text>
+<rect x="40" y="148" width="170" height="30" fill="#e8b3b3" stroke="#4a6fa5"/>
+<text x="49" y="167">Tools/vrun/tests/frames.rs</text>
+<circle cx="198" cy="153" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 2 hot / 0 warn / 7 info; confidence 1 high / 1 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="204.5" y="155.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+<rect x="40" y="192" width="170" height="30" fill="#bb1a1a" stroke="#4a6fa5"/>
+<text x="49" y="211" fill="#ffffff">Tools/vrun/tests/smoke.rs</text>
+<circle cx="194" cy="197" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>31 candidate finding(s): 5 hot / 6 warn / 20 info; confidence 10 high / 1 medium / 20 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="199.5" font-family="monospace" font-size="7" fill="#1b1b1b">31</text>
+</g>
+<text x="40" y="286" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="302" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="292" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="292" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="292" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="292" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="292" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="292" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="292" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="292" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="292" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="292" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="292" width="12" height="12" fill="#b30000"/>
+<text x="211" y="302" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="328" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

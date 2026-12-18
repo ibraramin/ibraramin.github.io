@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="312" viewBox="0 0 1100 312">
+<text x="40" y="56" font-family="monospace" font-size="13">…ent 9: Language/vlang/src/spark</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 36.38 per KLOC · 4 files — profile to confirm</text>
+<g stroke="#999999" stroke-width="1">
+<line x1="210" y1="119" x2="480" y2="119"/>
+<line x1="210" y1="119" x2="260" y2="119"/>
+<line x1="210" y1="119" x2="480" y2="163"/>
+<line x1="430" y1="119" x2="480" y2="119"/>
+<line x1="430" y1="119" x2="480" y2="163"/>
+</g>
+<g font-family="monospace" font-size="11">
+<rect x="480" y="104" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="489" y="123" fill="#ffffff">…nguage/vlang/src/spark/check.rs</text>
+<circle cx="634" cy="109" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>14 candidate finding(s): 1 hot / 4 warn / 9 info; confidence 7 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="640.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">14</text>
+<rect x="40" y="104" width="170" height="30" fill="#bb1a1a" stroke="#4a6fa5"/>
+<text x="49" y="123" fill="#ffffff">Language/vlang/src/spark/emit.rs</text>
+<circle cx="194" cy="109" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>13 candidate finding(s): 0 hot / 2 warn / 11 info; confidence 6 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">13</text>
+<rect x="260" y="104" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="269" y="123">Language/vlang/src/spark/mod.rs</text>
+<circle cx="418" cy="109" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 1 warn / 2 info; confidence 2 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="424.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="480" y="148" width="170" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="489" y="167">Language/vlang/src/spark/op.rs</text>
+<circle cx="638" cy="153" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 1 hot / 2 warn / 2 info; confidence 4 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="644.5" y="155.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+</g>
+<text x="40" y="242" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="258" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="248" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="248" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="248" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="248" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="248" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="248" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="248" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="248" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="248" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="248" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="248" width="12" height="12" fill="#b30000"/>
+<text x="211" y="258" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="300" font-family="monospace" font-size="11">1 cyclic edges broken (see ARCH-001 findings)</text>
+<text x="40" y="284" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

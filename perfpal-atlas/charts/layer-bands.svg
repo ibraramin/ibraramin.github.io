@@ -1,0 +1,468 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1814" height="2120" viewBox="0 0 1814 2120">
+<text x="40" y="56" font-family="monospace" font-size="13">Component bands — 20 components</text>
+<text x="40" y="76" font-family="monospace" font-size="11">heat = candidate file function cost (v2 where available; v1 fallback), normalized over shown files; files grouped by capped component; cross-component edges aggregated — profile to confirm</text>
+<rect x="40" y="104" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="122" font-family="monospace" font-size="11" fill="#2b3a55">1. Cpu/tests — 5 files</text>
+<rect x="40" y="198" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="216" font-family="monospace" font-size="11" fill="#2b3a55">2. Vm/src — 1 file</text>
+<rect x="40" y="292" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="310" font-family="monospace" font-size="11" fill="#2b3a55">3. Tools/vrun/src — 8 files</text>
+<rect x="40" y="386" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="404" font-family="monospace" font-size="11" fill="#2b3a55">4. Language/vlang/src/sema — 5 files</text>
+<rect x="40" y="480" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="498" font-family="monospace" font-size="11" fill="#2b3a55">5. Language/vlang/src/backend — 4 files</text>
+<rect x="40" y="574" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="592" font-family="monospace" font-size="11" fill="#2b3a55">6. Showcase/vshow/src — 3 files</text>
+<rect x="40" y="668" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="686" font-family="monospace" font-size="11" fill="#2b3a55">7. Tools/vrun/tests — 3 files</text>
+<rect x="40" y="762" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="780" font-family="monospace" font-size="11" fill="#2b3a55">8. Language/vlang/tests — 4 files</text>
+<rect x="40" y="856" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="874" font-family="monospace" font-size="11" fill="#2b3a55">9. Language/vlang/src/spark — 4 files</text>
+<rect x="40" y="950" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="968" font-family="monospace" font-size="11" fill="#2b3a55">10. Language/vasm/src — 8 files</text>
+<rect x="40" y="1044" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1062" font-family="monospace" font-size="11" fill="#2b3a55">11. OS/font — 1 file</text>
+<rect x="40" y="1138" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1156" font-family="monospace" font-size="11" fill="#2b3a55">12. Language/vasm/tests — 4 files</text>
+<rect x="40" y="1232" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1250" font-family="monospace" font-size="11" fill="#2b3a55">13. Language/vlang/src — 9 files</text>
+<rect x="40" y="1326" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1344" font-family="monospace" font-size="11" fill="#2b3a55">14. Showcase/test — 9 files</text>
+<rect x="40" y="1420" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1438" font-family="monospace" font-size="11" fill="#2b3a55">15. Cpu/src — 4 files</text>
+<rect x="40" y="1514" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1532" font-family="monospace" font-size="11" fill="#2b3a55">16. Gpu/src — 3 files</text>
+<rect x="40" y="1608" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1626" font-family="monospace" font-size="11" fill="#2b3a55">17. Drivers/src — 5 files</text>
+<rect x="40" y="1702" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1720" font-family="monospace" font-size="11" fill="#2b3a55">18. Cpu/tests/common — 1 file</text>
+<rect x="40" y="1796" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1814" font-family="monospace" font-size="11" fill="#2b3a55">19. Language/vasm/tests/common — 1 file</text>
+<rect x="40" y="1890" width="1614" height="78" fill="#f3f6fb" stroke="#d0d9e8"/>
+<text x="52" y="1908" font-family="monospace" font-size="11" fill="#2b3a55">20. Showcase/web — 1 file</text>
+<g stroke="#999999" stroke-width="1">
+<line x1="742" y1="1471" x2="232" y2="1471"/>
+<line x1="742" y1="1471" x2="412" y2="1471"/>
+<line x1="742" y1="1471" x2="52" y2="1471"/>
+<line x1="202" y1="1471" x2="232" y2="1471"/>
+<line x1="202" y1="1471" x2="412" y2="1471"/>
+<line x1="922" y1="1659" x2="52" y2="1659"/>
+<line x1="922" y1="1659" x2="412" y2="1659"/>
+<line x1="922" y1="1659" x2="232" y2="1659"/>
+<line x1="922" y1="1659" x2="592" y2="1659"/>
+<line x1="202" y1="1565" x2="412" y2="1565"/>
+<line x1="202" y1="1565" x2="232" y2="1565"/>
+<line x1="382" y1="1565" x2="412" y2="1565"/>
+<line x1="202" y1="1001" x2="1132" y2="1001"/>
+<line x1="202" y1="1001" x2="232" y2="1001"/>
+<line x1="202" y1="1001" x2="952" y2="1001"/>
+<line x1="202" y1="1001" x2="412" y2="1001"/>
+<line x1="202" y1="1001" x2="772" y2="1001"/>
+<line x1="742" y1="1001" x2="952" y2="1001"/>
+<line x1="742" y1="1001" x2="772" y2="1001"/>
+<line x1="382" y1="1001" x2="412" y2="1001"/>
+<line x1="1462" y1="1001" x2="52" y2="1001"/>
+<line x1="1462" y1="1001" x2="1132" y2="1001"/>
+<line x1="1462" y1="1001" x2="592" y2="1001"/>
+<line x1="1462" y1="1001" x2="232" y2="1001"/>
+<line x1="1462" y1="1001" x2="952" y2="1001"/>
+<line x1="1462" y1="1001" x2="412" y2="1001"/>
+<line x1="1462" y1="1001" x2="772" y2="1001"/>
+<line x1="1642" y1="1283" x2="772" y2="1283"/>
+<line x1="562" y1="531" x2="52" y2="531"/>
+<line x1="562" y1="531" x2="592" y2="531"/>
+<line x1="382" y1="531" x2="412" y2="531"/>
+<line x1="382" y1="531" x2="52" y2="531"/>
+<line x1="382" y1="531" x2="592" y2="531"/>
+<line x1="742" y1="531" x2="52" y2="531"/>
+<line x1="562" y1="1283" x2="1492" y2="1283"/>
+<line x1="562" y1="1283" x2="592" y2="1283"/>
+<line x1="382" y1="1283" x2="772" y2="1283"/>
+<line x1="382" y1="1283" x2="952" y2="1283"/>
+<line x1="1462" y1="1283" x2="1492" y2="1283"/>
+<line x1="1462" y1="1283" x2="772" y2="1283"/>
+<line x1="1462" y1="1283" x2="412" y2="1283"/>
+<line x1="1462" y1="1283" x2="232" y2="1283"/>
+<line x1="1462" y1="1283" x2="52" y2="1283"/>
+<line x1="1462" y1="1283" x2="592" y2="1283"/>
+<line x1="1462" y1="1283" x2="952" y2="1283"/>
+<line x1="202" y1="1283" x2="1492" y2="1283"/>
+<line x1="202" y1="1283" x2="772" y2="1283"/>
+<line x1="202" y1="1283" x2="232" y2="1283"/>
+<line x1="202" y1="1283" x2="952" y2="1283"/>
+<line x1="202" y1="437" x2="772" y2="437"/>
+<line x1="202" y1="437" x2="232" y2="437"/>
+<line x1="202" y1="437" x2="592" y2="437"/>
+<line x1="562" y1="437" x2="52" y2="437"/>
+<line x1="562" y1="437" x2="772" y2="437"/>
+<line x1="562" y1="437" x2="232" y2="437"/>
+<line x1="562" y1="437" x2="592" y2="437"/>
+<line x1="922" y1="437" x2="232" y2="437"/>
+<line x1="922" y1="437" x2="592" y2="437"/>
+<line x1="382" y1="437" x2="592" y2="437"/>
+<line x1="742" y1="1283" x2="772" y2="1283"/>
+<line x1="382" y1="907" x2="52" y2="907"/>
+<line x1="382" y1="907" x2="592" y2="907"/>
+<line x1="382" y1="907" x2="412" y2="907"/>
+<line x1="742" y1="907" x2="52" y2="907"/>
+<line x1="742" y1="907" x2="412" y2="907"/>
+<line x1="1102" y1="1283" x2="772" y2="1283"/>
+<line x1="202" y1="625" x2="232" y2="625"/>
+<line x1="202" y1="625" x2="412" y2="625"/>
+<line x1="922" y1="343" x2="1312" y2="343"/>
+<line x1="922" y1="343" x2="952" y2="343"/>
+<line x1="382" y1="343" x2="1312" y2="343"/>
+<line x1="202" y1="343" x2="772" y2="343"/>
+<line x1="202" y1="343" x2="592" y2="343"/>
+<line x1="202" y1="343" x2="1132" y2="343"/>
+<line x1="202" y1="343" x2="232" y2="343"/>
+<line x1="202" y1="343" x2="412" y2="343"/>
+<line x1="202" y1="343" x2="1312" y2="343"/>
+<line x1="202" y1="343" x2="952" y2="343"/>
+</g>
+<g font-family="monospace" font-size="11" fill="#2b3a55">
+<line x1="1694" y1="143" x2="1694" y2="1741" stroke="#7a8ba6" stroke-width="5"/>
+<text x="1700" y="946">4</text>
+<line x1="1702" y1="425" x2="1702" y2="1271" stroke="#7a8ba6" stroke-width="6"/>
+<text x="1708" y="852">8</text>
+<line x1="1710" y1="519" x2="1710" y2="425" stroke="#7a8ba6" stroke-width="6"/>
+<text x="1716" y="476">5</text>
+<line x1="1718" y1="519" x2="1718" y2="1271" stroke="#7a8ba6" stroke-width="5"/>
+<text x="1724" y="899">4</text>
+<line x1="1694" y1="895" x2="1694" y2="1271" stroke="#7a8ba6" stroke-width="6"/>
+<text x="1700" y="1087">7</text>
+<line x1="1702" y1="1177" x2="1702" y2="1835" stroke="#7a8ba6" stroke-width="3"/>
+<text x="1708" y="1510">2</text>
+<line x1="1710" y1="1271" x2="1710" y2="425" stroke="#7a8ba6" stroke-width="2"/>
+<text x="1716" y="852">1</text>
+<line x1="1718" y1="1271" x2="1718" y2="519" stroke="#7a8ba6" stroke-width="2"/>
+<text x="1724" y="899">1</text>
+<line x1="1694" y1="1271" x2="1694" y2="895" stroke="#7a8ba6" stroke-width="2"/>
+<text x="1700" y="1087">1</text>
+</g>
+<g font-family="monospace" font-size="11">
+<rect x="52" y="140" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="159">Cpu/tests/system.rs</text>
+<circle cx="182" cy="145" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>178 candidate finding(s): 0 hot / 0 warn / 178 info; confidence 0 high / 0 medium / 178 low — static candidates, profile to confirm</title></circle>
+<text x="188.5" y="147.5" font-family="monospace" font-size="7" fill="#1b1b1b">178</text>
+<rect x="232" y="140" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="159">Cpu/tests/alu.rs</text>
+<circle cx="362" cy="145" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>162 candidate finding(s): 0 hot / 0 warn / 162 info; confidence 0 high / 0 medium / 162 low — static candidates, profile to confirm</title></circle>
+<text x="368.5" y="147.5" font-family="monospace" font-size="7" fill="#1b1b1b">162</text>
+<rect x="412" y="140" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="159">Cpu/tests/memory.rs</text>
+<circle cx="546" cy="145" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>98 candidate finding(s): 0 hot / 0 warn / 98 info; confidence 0 high / 0 medium / 98 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="147.5" font-family="monospace" font-size="7" fill="#1b1b1b">98</text>
+<rect x="592" y="140" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="600" y="159">Cpu/tests/control.rs</text>
+<circle cx="726" cy="145" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>91 candidate finding(s): 0 hot / 0 warn / 91 info; confidence 0 high / 0 medium / 91 low — static candidates, profile to confirm</title></circle>
+<text x="732.5" y="147.5" font-family="monospace" font-size="7" fill="#1b1b1b">91</text>
+<rect x="772" y="140" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="780" y="159">Cpu/tests/bus.rs</text>
+<circle cx="906" cy="145" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>29 candidate finding(s): 0 hot / 0 warn / 29 info; confidence 0 high / 0 medium / 29 low — static candidates, profile to confirm</title></circle>
+<text x="912.5" y="147.5" font-family="monospace" font-size="7" fill="#1b1b1b">29</text>
+<rect x="52" y="234" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="60" y="253">Vm/src/lib.rs</text>
+<circle cx="186" cy="239" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>55 candidate finding(s): 0 hot / 1 warn / 54 info; confidence 7 high / 0 medium / 48 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="241.5" font-family="monospace" font-size="7" fill="#1b1b1b">55</text>
+<rect x="52" y="328" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="60" y="347">Tools/vrun/src/main.rs</text>
+<circle cx="186" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>25 candidate finding(s): 5 hot / 5 warn / 15 info; confidence 9 high / 1 medium / 15 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">25</text>
+<rect x="232" y="328" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="347">Tools/vrun/src/lang.rs</text>
+<circle cx="366" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>27 candidate finding(s): 6 hot / 3 warn / 18 info; confidence 5 high / 4 medium / 18 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">27</text>
+<rect x="412" y="328" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="420" y="347">Tools/vrun/src/png.rs</text>
+<circle cx="546" cy="333" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>13 candidate finding(s): 0 hot / 10 warn / 3 info; confidence 2 high / 10 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">13</text>
+<rect x="592" y="328" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="347">Tools/vrun/src/diskpack.rs</text>
+<circle cx="726" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>15 candidate finding(s): 3 hot / 8 warn / 4 info; confidence 8 high / 3 medium / 4 low — static candidates, profile to confirm</title></circle>
+<text x="732.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">15</text>
+<rect x="772" y="328" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="780" y="347">Tools/vrun/src/corpus.rs</text>
+<circle cx="906" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>14 candidate finding(s): 2 hot / 3 warn / 9 info; confidence 3 high / 2 medium / 9 low — static candidates, profile to confirm</title></circle>
+<text x="912.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">14</text>
+<rect x="952" y="328" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="960" y="347">Tools/vrun/src/runner.rs</text>
+<circle cx="1086" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>11 candidate finding(s): 1 hot / 2 warn / 8 info; confidence 2 high / 1 medium / 8 low — static candidates, profile to confirm</title></circle>
+<text x="1092.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">11</text>
+<rect x="1132" y="328" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1140" y="347">Tools/vrun/src/keys.rs</text>
+<circle cx="1270" cy="333" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>3 candidate finding(s): 1 hot / 1 warn / 1 info; confidence 2 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="1276.5" y="335.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="1312" y="328" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1320" y="347">Tools/vrun/src/resolver.rs</text>
+<circle cx="1457" cy="333" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 0 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<rect x="52" y="422" width="150" height="30" fill="#bb1a1a" stroke="#4a6fa5"/>
+<text x="60" y="441" fill="#ffffff">Language/vlang/src/sema/check.rs</text>
+<circle cx="182" cy="427" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>124 candidate finding(s): 3 hot / 7 warn / 114 info; confidence 17 high / 0 medium / 107 low — static candidates, profile to confirm</title></circle>
+<text x="188.5" y="429.5" font-family="monospace" font-size="7" fill="#1b1b1b">124</text>
+<rect x="232" y="422" width="150" height="30" fill="#e8b3b3" stroke="#4a6fa5"/>
+<text x="240" y="441">…guage/vlang/src/sema/resolve.rs</text>
+<circle cx="366" cy="427" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>48 candidate finding(s): 4 hot / 6 warn / 38 info; confidence 16 high / 0 medium / 32 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="429.5" font-family="monospace" font-size="7" fill="#1b1b1b">48</text>
+<rect x="412" y="422" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="420" y="441">…nguage/vlang/src/sema/consts.rs</text>
+<circle cx="546" cy="427" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>29 candidate finding(s): 0 hot / 3 warn / 26 info; confidence 4 high / 0 medium / 25 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="429.5" font-family="monospace" font-size="7" fill="#1b1b1b">29</text>
+<rect x="592" y="422" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="441">Language/vlang/src/sema/types.rs</text>
+<circle cx="730" cy="427" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 0 hot / 0 warn / 5 info; confidence 3 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="736.5" y="429.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="772" y="422" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="780" y="441">Language/vlang/src/sema/mod.rs</text>
+<circle cx="910" cy="427" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>2 candidate finding(s): 0 hot / 0 warn / 2 info; confidence 0 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="916.5" y="429.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+<rect x="52" y="516" width="150" height="30" fill="#ca4d4d" stroke="#4a6fa5"/>
+<text x="60" y="535" fill="#ffffff">Language/vlang/src/backend/ir.rs</text>
+<circle cx="186" cy="521" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>97 candidate finding(s): 5 hot / 11 warn / 81 info; confidence 25 high / 3 medium / 69 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="523.5" font-family="monospace" font-size="7" fill="#1b1b1b">97</text>
+<rect x="232" y="516" width="150" height="30" fill="#e19999" stroke="#4a6fa5"/>
+<text x="240" y="535">…nguage/vlang/src/backend/mod.rs</text>
+<circle cx="370" cy="521" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 1 hot / 0 warn / 4 info; confidence 1 high / 0 medium / 4 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="523.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="412" y="516" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="420" y="535">…guage/vlang/src/backend/emit.rs</text>
+<circle cx="546" cy="521" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>26 candidate finding(s): 8 hot / 2 warn / 16 info; confidence 5 high / 8 medium / 13 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="523.5" font-family="monospace" font-size="7" fill="#1b1b1b">26</text>
+<rect x="592" y="516" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="535">…e/vlang/src/backend/regalloc.rs</text>
+<circle cx="726" cy="521" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>17 candidate finding(s): 0 hot / 8 warn / 9 info; confidence 8 high / 0 medium / 9 low — static candidates, profile to confirm</title></circle>
+<text x="732.5" y="523.5" font-family="monospace" font-size="7" fill="#1b1b1b">17</text>
+<rect x="52" y="610" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="629">Showcase/vshow/src/lib.rs</text>
+<circle cx="186" cy="615" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>19 candidate finding(s): 2 hot / 2 warn / 15 info; confidence 3 high / 1 medium / 15 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="617.5" font-family="monospace" font-size="7" fill="#1b1b1b">19</text>
+<rect x="232" y="610" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="629">Showcase/vshow/src/compile.rs</text>
+<circle cx="366" cy="615" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>12 candidate finding(s): 1 hot / 1 warn / 10 info; confidence 2 high / 0 medium / 10 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="617.5" font-family="monospace" font-size="7" fill="#1b1b1b">12</text>
+<rect x="412" y="610" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="629">Showcase/vshow/src/trace.rs</text>
+<circle cx="550" cy="615" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 0 hot / 1 warn / 4 info; confidence 0 high / 0 medium / 5 low — static candidates, profile to confirm</title></circle>
+<text x="556.5" y="617.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="52" y="704" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="723">Tools/vrun/tests/cli.rs</text>
+<circle cx="186" cy="709" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>19 candidate finding(s): 3 hot / 0 warn / 16 info; confidence 2 high / 1 medium / 16 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="711.5" font-family="monospace" font-size="7" fill="#1b1b1b">19</text>
+<rect x="232" y="704" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="723">Tools/vrun/tests/smoke.rs</text>
+<circle cx="366" cy="709" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>31 candidate finding(s): 5 hot / 6 warn / 20 info; confidence 10 high / 1 medium / 20 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="711.5" font-family="monospace" font-size="7" fill="#1b1b1b">31</text>
+<rect x="412" y="704" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="723">Tools/vrun/tests/frames.rs</text>
+<circle cx="550" cy="709" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 2 hot / 0 warn / 7 info; confidence 1 high / 1 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="556.5" y="711.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+<rect x="52" y="798" width="150" height="30" fill="#c23333" stroke="#4a6fa5"/>
+<text x="60" y="817" fill="#ffffff">Language/vlang/tests/spark.rs</text>
+<circle cx="190" cy="803" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 1 hot / 0 warn / 8 info; confidence 2 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="805.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+<rect x="232" y="798" width="150" height="30" fill="#d98080" stroke="#4a6fa5"/>
+<text x="240" y="817">…age/vlang/tests/backend_core.rs</text>
+<circle cx="366" cy="803" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>18 candidate finding(s): 3 hot / 2 warn / 13 info; confidence 5 high / 0 medium / 13 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="805.5" font-family="monospace" font-size="7" fill="#1b1b1b">18</text>
+<rect x="412" y="798" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="420" y="817">Language/vlang/tests/frontend.rs</text>
+<circle cx="546" cy="803" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>27 candidate finding(s): 2 hot / 2 warn / 23 info; confidence 2 high / 3 medium / 22 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="805.5" font-family="monospace" font-size="7" fill="#1b1b1b">27</text>
+<rect x="592" y="798" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="817">Language/vlang/tests/exec.rs</text>
+<circle cx="726" cy="803" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>19 candidate finding(s): 5 hot / 0 warn / 14 info; confidence 1 high / 4 medium / 14 low — static candidates, profile to confirm</title></circle>
+<text x="732.5" y="805.5" font-family="monospace" font-size="7" fill="#1b1b1b">19</text>
+<rect x="52" y="892" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="60" y="911">…nguage/vlang/src/spark/check.rs</text>
+<circle cx="186" cy="897" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>14 candidate finding(s): 1 hot / 4 warn / 9 info; confidence 7 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="899.5" font-family="monospace" font-size="7" fill="#1b1b1b">14</text>
+<rect x="232" y="892" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="240" y="911">Language/vlang/src/spark/emit.rs</text>
+<circle cx="366" cy="897" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>13 candidate finding(s): 0 hot / 2 warn / 11 info; confidence 6 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="899.5" font-family="monospace" font-size="7" fill="#1b1b1b">13</text>
+<rect x="412" y="892" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="911">Language/vlang/src/spark/op.rs</text>
+<circle cx="550" cy="897" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 1 hot / 2 warn / 2 info; confidence 4 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="556.5" y="899.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="592" y="892" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="600" y="911">Language/vlang/src/spark/mod.rs</text>
+<circle cx="730" cy="897" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 1 warn / 2 info; confidence 2 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="736.5" y="899.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="52" y="986" width="150" height="30" fill="#d98080" stroke="#4a6fa5"/>
+<text x="60" y="1005">Language/vasm/src/asm.rs</text>
+<circle cx="186" cy="991" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>56 candidate finding(s): 4 hot / 16 warn / 36 info; confidence 19 high / 4 medium / 33 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">56</text>
+<rect x="232" y="986" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="1005">Language/vasm/src/expr.rs</text>
+<circle cx="370" cy="991" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>8 candidate finding(s): 0 hot / 1 warn / 7 info; confidence 2 high / 0 medium / 6 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">8</text>
+<rect x="412" y="986" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="420" y="1005">Language/vasm/src/lex.rs</text>
+<circle cx="546" cy="991" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>11 candidate finding(s): 0 hot / 8 warn / 3 info; confidence 8 high / 0 medium / 3 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">11</text>
+<rect x="592" y="986" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="1005">Language/vasm/src/disasm.rs</text>
+<circle cx="730" cy="991" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>7 candidate finding(s): 2 hot / 3 warn / 2 info; confidence 5 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="736.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">7</text>
+<rect x="772" y="986" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="780" y="1005">Language/vasm/src/reg.rs</text>
+<circle cx="910" cy="991" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>4 candidate finding(s): 0 hot / 2 warn / 2 info; confidence 2 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="916.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">4</text>
+<rect x="952" y="986" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="960" y="1005">Language/vasm/src/image.rs</text>
+<circle cx="1090" cy="991" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>2 candidate finding(s): 0 hot / 0 warn / 2 info; confidence 1 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="1096.5" y="993.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+<rect x="1132" y="986" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1140" y="1005">Language/vasm/src/diag.rs</text>
+<rect x="1312" y="986" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1320" y="1005">Language/vasm/src/lib.rs</text>
+<rect x="52" y="1080" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="60" y="1099">OS/font/gen_font.py</text>
+<circle cx="190" cy="1085" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>4 candidate finding(s): 0 hot / 4 warn / 0 info; confidence 0 high / 4 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="1087.5" font-family="monospace" font-size="7" fill="#1b1b1b">4</text>
+<rect x="52" y="1174" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="1193">Language/vasm/tests/roundtrip.rs</text>
+<circle cx="190" cy="1179" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>6 candidate finding(s): 0 hot / 2 warn / 4 info; confidence 2 high / 0 medium / 4 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="1181.5" font-family="monospace" font-size="7" fill="#1b1b1b">6</text>
+<rect x="232" y="1174" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="240" y="1193">Language/vasm/tests/assemble.rs</text>
+<circle cx="366" cy="1179" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>16 candidate finding(s): 1 hot / 0 warn / 15 info; confidence 1 high / 0 medium / 15 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="1181.5" font-family="monospace" font-size="7" fill="#1b1b1b">16</text>
+<rect x="412" y="1174" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="1193">Language/vasm/tests/image.rs</text>
+<rect x="592" y="1174" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="600" y="1193">Language/vasm/tests/reserved.rs</text>
+<circle cx="737" cy="1179" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 0 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<rect x="52" y="1268" width="150" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="60" y="1287" fill="#ffffff">Language/vlang/src/parser.rs</text>
+<circle cx="186" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>33 candidate finding(s): 2 hot / 4 warn / 27 info; confidence 11 high / 0 medium / 22 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">33</text>
+<rect x="232" y="1268" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="240" y="1287">Language/vlang/src/lexer.rs</text>
+<circle cx="370" cy="1273" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>9 candidate finding(s): 0 hot / 4 warn / 5 info; confidence 4 high / 2 medium / 3 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">9</text>
+<rect x="412" y="1268" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="420" y="1287">Language/vlang/src/dump.rs</text>
+<circle cx="546" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>20 candidate finding(s): 6 hot / 5 warn / 9 info; confidence 9 high / 5 medium / 6 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">20</text>
+<rect x="592" y="1268" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="1287">Language/vlang/src/source.rs</text>
+<circle cx="730" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>5 candidate finding(s): 1 hot / 0 warn / 4 info; confidence 4 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<text x="736.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">5</text>
+<rect x="772" y="1268" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="780" y="1287">Language/vlang/src/diag.rs</text>
+<circle cx="917" cy="1273" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>1 candidate finding(s): 0 hot / 1 warn / 0 info; confidence 0 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="952" y="1268" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="960" y="1287">Language/vlang/src/token.rs</text>
+<circle cx="1090" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="2.2"><title>2 candidate finding(s): 1 hot / 1 warn / 0 info; confidence 2 high / 0 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="1096.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+<rect x="1132" y="1268" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="1140" y="1287">Language/vlang/src/main.rs</text>
+<circle cx="1266" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>10 candidate finding(s): 1 hot / 4 warn / 5 info; confidence 0 high / 5 medium / 5 low — static candidates, profile to confirm</title></circle>
+<text x="1272.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">10</text>
+<rect x="1312" y="1268" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1320" y="1287">Language/vlang/src/lib.rs</text>
+<circle cx="1446" cy="1273" r="4" fill="#c0392b" stroke="#1b1b1b" stroke-width="0.6"><title>11 candidate finding(s): 1 hot / 0 warn / 10 info; confidence 2 high / 0 medium / 9 low — static candidates, profile to confirm</title></circle>
+<text x="1452.5" y="1275.5" font-family="monospace" font-size="7" fill="#1b1b1b">11</text>
+<rect x="1492" y="1268" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1500" y="1287">Language/vlang/src/ast.rs</text>
+<rect x="52" y="1362" width="150" height="30" fill="#e19999" stroke="#4a6fa5"/>
+<text x="60" y="1381">Showcase/test/capture.mjs</text>
+<circle cx="186" cy="1367" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>18 candidate finding(s): 0 hot / 15 warn / 3 info; confidence 0 high / 18 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="1369.5" font-family="monospace" font-size="7" fill="#1b1b1b">18</text>
+<rect x="232" y="1362" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="1381">Showcase/test/screenshot.py</text>
+<circle cx="370" cy="1367" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 0 warn / 3 info; confidence 2 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="1369.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="412" y="1362" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="420" y="1381">Showcase/test/variants2-shots.py</text>
+<circle cx="546" cy="1367" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>15 candidate finding(s): 0 hot / 9 warn / 6 info; confidence 3 high / 12 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="552.5" y="1369.5" font-family="monospace" font-size="7" fill="#1b1b1b">15</text>
+<rect x="592" y="1362" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="1381">Showcase/test/smoke.mjs</text>
+<circle cx="737" cy="1367" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>1 candidate finding(s): 0 hot / 1 warn / 0 info; confidence 0 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="772" y="1362" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="780" y="1381">Showcase/test/compile-smoke.mjs</text>
+<rect x="952" y="1362" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="960" y="1381">Showcase/test/measure-turns.mjs</text>
+<circle cx="1090" cy="1367" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 2 warn / 1 info; confidence 0 high / 3 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="1096.5" y="1369.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="1132" y="1362" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1140" y="1381">…e/test/variants-round1-shots.py</text>
+<circle cx="1270" cy="1367" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>8 candidate finding(s): 0 hot / 5 warn / 3 info; confidence 0 high / 8 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="1276.5" y="1369.5" font-family="monospace" font-size="7" fill="#1b1b1b">8</text>
+<rect x="1312" y="1362" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1320" y="1381">Showcase/test/pacing-probe.py</text>
+<circle cx="1457" cy="1367" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="2.2"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 1 high / 0 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="1492" y="1362" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="1500" y="1381">…owcase/test/transcript-dump.mjs</text>
+<rect x="52" y="1456" width="150" height="30" fill="#e8b3b3" stroke="#4a6fa5"/>
+<text x="60" y="1475">Cpu/src/machine.rs</text>
+<circle cx="190" cy="1461" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>6 candidate finding(s): 0 hot / 1 warn / 5 info; confidence 1 high / 0 medium / 5 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="1463.5" font-family="monospace" font-size="7" fill="#1b1b1b">6</text>
+<rect x="232" y="1456" width="150" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="240" y="1475">Cpu/src/bus.rs</text>
+<circle cx="366" cy="1461" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>15 candidate finding(s): 0 hot / 0 warn / 15 info; confidence 9 high / 0 medium / 6 low — static candidates, profile to confirm</title></circle>
+<text x="372.5" y="1463.5" font-family="monospace" font-size="7" fill="#1b1b1b">15</text>
+<rect x="412" y="1456" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="1475">Cpu/src/csr.rs</text>
+<rect x="592" y="1456" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="600" y="1475">Cpu/src/lib.rs</text>
+<rect x="52" y="1550" width="150" height="30" fill="#e8b3b3" stroke="#4a6fa5"/>
+<text x="60" y="1569">Gpu/src/lib.rs</text>
+<circle cx="186" cy="1555" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>15 candidate finding(s): 0 hot / 4 warn / 11 info; confidence 2 high / 1 medium / 12 low — static candidates, profile to confirm</title></circle>
+<text x="192.5" y="1557.5" font-family="monospace" font-size="7" fill="#1b1b1b">15</text>
+<rect x="232" y="1550" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="1569">Gpu/src/vm.rs</text>
+<circle cx="370" cy="1555" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="0.6"><title>7 candidate finding(s): 0 hot / 1 warn / 6 info; confidence 1 high / 2 medium / 4 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="1557.5" font-family="monospace" font-size="7" fill="#1b1b1b">7</text>
+<rect x="412" y="1550" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="420" y="1569">Gpu/src/lut.rs</text>
+<rect x="52" y="1644" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="1663">Drivers/src/disk.rs</text>
+<circle cx="190" cy="1649" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>7 candidate finding(s): 0 hot / 0 warn / 7 info; confidence 0 high / 0 medium / 7 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="1651.5" font-family="monospace" font-size="7" fill="#1b1b1b">7</text>
+<rect x="232" y="1644" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="240" y="1663">Drivers/src/timer.rs</text>
+<circle cx="370" cy="1649" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>2 candidate finding(s): 0 hot / 0 warn / 2 info; confidence 0 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="376.5" y="1651.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+<rect x="412" y="1644" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="420" y="1663">Drivers/src/keyboard.rs</text>
+<circle cx="550" cy="1649" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>3 candidate finding(s): 0 hot / 0 warn / 3 info; confidence 0 high / 0 medium / 3 low — static candidates, profile to confirm</title></circle>
+<text x="556.5" y="1651.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="592" y="1644" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="600" y="1663">Drivers/src/uart.rs</text>
+<circle cx="730" cy="1649" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>2 candidate finding(s): 0 hot / 0 warn / 2 info; confidence 0 high / 0 medium / 2 low — static candidates, profile to confirm</title></circle>
+<text x="736.5" y="1651.5" font-family="monospace" font-size="7" fill="#1b1b1b">2</text>
+<rect x="772" y="1644" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="780" y="1663">Drivers/src/lib.rs</text>
+<rect x="52" y="1738" width="150" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="60" y="1757">Cpu/tests/common/mod.rs</text>
+<circle cx="197" cy="1743" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 0 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<rect x="52" y="1832" width="150" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="60" y="1851">…nguage/vasm/tests/common/mod.rs</text>
+<circle cx="197" cy="1837" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="0.6"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 0 high / 0 medium / 1 low — static candidates, profile to confirm</title></circle>
+<rect x="52" y="1926" width="150" height="30" fill="#e8b3b3" stroke="#4a6fa5"/>
+<text x="60" y="1945">Showcase/web/app.js</text>
+<circle cx="190" cy="1931" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>6 candidate finding(s): 0 hot / 5 warn / 1 info; confidence 0 high / 6 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="196.5" y="1933.5" font-family="monospace" font-size="7" fill="#1b1b1b">6</text>
+</g>
+<text x="40" y="2034" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="2050" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="2040" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="2040" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="2040" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="2040" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="2040" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="2040" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="2040" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="2040" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="2040" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="2040" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="2040" width="12" height="12" fill="#b30000"/>
+<text x="211" y="2050" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="2108" font-family="monospace" font-size="11">cross-component file edges aggregated (includes + resolved calls)</text>
+<text x="40" y="2092" font-family="monospace" font-size="11">1269 LOW-confidence call edges excluded (name-based; ADR-0001)</text>
+<text x="40" y="2076" font-family="monospace" font-size="11">4 cyclic intra-band edges broken</text>
+</svg>

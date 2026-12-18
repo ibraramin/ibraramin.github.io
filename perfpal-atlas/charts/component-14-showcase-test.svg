@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="604" viewBox="0 0 1100 604">
+<text x="40" y="56" font-family="monospace" font-size="13">Component 14: Showcase/test</text>
+<text x="40" y="76" font-family="monospace" font-size="11">candidate finding density 24.71 per KLOC · 9 files — profile to confirm</text>
+<g font-family="monospace" font-size="11">
+<rect x="40" y="104" width="170" height="30" fill="#b30000" stroke="#4a6fa5"/>
+<text x="49" y="123" fill="#ffffff">Showcase/test/capture.mjs</text>
+<circle cx="194" cy="109" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>18 candidate finding(s): 0 hot / 15 warn / 3 info; confidence 0 high / 18 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="111.5" font-family="monospace" font-size="7" fill="#1b1b1b">18</text>
+<rect x="40" y="148" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="167">Showcase/test/compile-smoke.mjs</text>
+<rect x="40" y="192" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="211">Showcase/test/measure-turns.mjs</text>
+<circle cx="198" cy="197" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 2 warn / 1 info; confidence 0 high / 3 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="204.5" y="199.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="40" y="236" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="255">Showcase/test/pacing-probe.py</text>
+<circle cx="205" cy="241" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="2.2"><title>1 candidate finding(s): 0 hot / 0 warn / 1 info; confidence 1 high / 0 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="40" y="280" width="170" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="49" y="299">Showcase/test/screenshot.py</text>
+<circle cx="198" cy="285" r="4" fill="#2e6da4" stroke="#1b1b1b" stroke-width="1.2"><title>3 candidate finding(s): 0 hot / 0 warn / 3 info; confidence 2 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="204.5" y="287.5" font-family="monospace" font-size="7" fill="#1b1b1b">3</text>
+<rect x="40" y="324" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="343">Showcase/test/smoke.mjs</text>
+<circle cx="205" cy="329" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>1 candidate finding(s): 0 hot / 1 warn / 0 info; confidence 0 high / 1 medium / 0 low — static candidates, profile to confirm</title></circle>
+<rect x="40" y="368" width="170" height="30" fill="#ffffff" stroke="#4a6fa5"/>
+<text x="49" y="387">…owcase/test/transcript-dump.mjs</text>
+<rect x="40" y="412" width="170" height="30" fill="#f7e6e6" stroke="#4a6fa5"/>
+<text x="49" y="431">…e/test/variants-round1-shots.py</text>
+<circle cx="198" cy="417" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>8 candidate finding(s): 0 hot / 5 warn / 3 info; confidence 0 high / 8 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="204.5" y="419.5" font-family="monospace" font-size="7" fill="#1b1b1b">8</text>
+<rect x="40" y="456" width="170" height="30" fill="#f0cccc" stroke="#4a6fa5"/>
+<text x="49" y="475">Showcase/test/variants2-shots.py</text>
+<circle cx="194" cy="461" r="4" fill="#d68910" stroke="#1b1b1b" stroke-width="1.2"><title>15 candidate finding(s): 0 hot / 9 warn / 6 info; confidence 3 high / 12 medium / 0 low — static candidates, profile to confirm</title></circle>
+<text x="200.5" y="463.5" font-family="monospace" font-size="7" fill="#1b1b1b">15</text>
+</g>
+<text x="40" y="550" font-family="monospace" font-size="11">finding dots: fill = severity (hot/warn/info), ring = lowest confidence present (thick HIGH / medium MEDIUM / thin LOW) — static candidates, profile to confirm</text>
+<text x="40" y="566" font-family="monospace" font-size="11">cool</text>
+<rect x="73" y="556" width="12" height="12" fill="#ffffff"/>
+<rect x="85" y="556" width="12" height="12" fill="#f7e6e6"/>
+<rect x="97" y="556" width="12" height="12" fill="#f0cccc"/>
+<rect x="109" y="556" width="12" height="12" fill="#e8b3b3"/>
+<rect x="121" y="556" width="12" height="12" fill="#e19999"/>
+<rect x="133" y="556" width="12" height="12" fill="#d98080"/>
+<rect x="145" y="556" width="12" height="12" fill="#d16666"/>
+<rect x="157" y="556" width="12" height="12" fill="#ca4d4d"/>
+<rect x="169" y="556" width="12" height="12" fill="#c23333"/>
+<rect x="181" y="556" width="12" height="12" fill="#bb1a1a"/>
+<rect x="193" y="556" width="12" height="12" fill="#b30000"/>
+<text x="211" y="566" font-family="monospace" font-size="11">hot</text>
+<text x="40" y="592" font-family="monospace" font-size="11">heat = candidate function cost (v2 where available; v1 fallback) — profile to confirm</text>
+</svg>

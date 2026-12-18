@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Language — V-lang tour · Strata</title>
+  <meta name="description" content="V-lang: a strict C-like systems language with 32-bit integers only, no implicit conversions, extern syscall builtins, and a spark shader subset. Includes a real, runnable excerpt.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="wordmark" href="index.html">STRATA</a>
+      <nav class="main" aria-label="Site">
+        <a href="index.html">Machine</a>
+        <a href="architecture.html">Architecture</a>
+        <a href="language.html" aria-current="page">Language</a>
+        <a href="programs.html">Programs</a>
+        <a href="learn.html">Learn</a>
+        <a href="proof.html">Proof</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <p class="eyebrow">Language</p>
+      <h1 class="display">V-lang: <em>strict and small.</em></h1>
+      <p class="lede">I wrote the whole stack in V-lang: kernel, drivers, shell, and every app on this site. It looks like C. The compiler is strict about types and conversions, and it will not fill gaps for you. Below are the five rules, then a real snippet you can run.</p>
+      <p style="margin-top:1.2rem"><a class="btn primary" href="index.html#compile">Run the snippet in the live compile panel</a></p>
+    </div>
+
+    <section aria-label="language principles">
+      <div class="sec-head"><span class="no">01</span><h2>The five rules</h2><span class="note">the rules,<br>checked at compile time</span></div>
+      <div class="cols-3">
+        <div class="principle">
+          <span class="no">RULE 1</span>
+          <h3>Integers only</h3>
+          <p>Arithmetic is <strong>32-bit integers</strong>: <code>i32</code> and <code>u32</code>. There is no floating point in the language, matching a CPU with no FPU. If you need a fraction, you carry a scale factor yourself.</p>
+        </div>
+        <div class="principle">
+          <span class="no">RULE 2</span>
+          <h3>No implicit conversions</h3>
+          <p>Nothing widens or narrows behind your back. A byte becomes an integer only when you write the cast (<code>(n % 10 + 48) as u8</code> in the snippet below). Every conversion stays visible in the source.</p>
+        </div>
+        <div class="principle">
+          <span class="no">RULE 3</span>
+          <h3>Pointers, structs, arrays</h3>
+          <p>You declare the building blocks yourself: <strong>pointers</strong> (<code>*u8</code>), <strong>structs</strong>, and <strong>arrays</strong>. <code>s[i]</code> walks a string by hand. Nothing allocates behind your back.</p>
+        </div>
+        <div class="principle">
+          <span class="no">RULE 4</span>
+          <h3><code>extern</code> reaches the machine</h3>
+          <p>Syscalls and memory-mapped I/O go through <strong><code>extern</code> builtins</strong>. <code>mmio_write8</code> writes a byte to a device register. Other builtins call into the kernel console, GPU and filesystem services.</p>
+        </div>
+        <div class="principle">
+          <span class="no">RULE 5</span>
+          <h3>Spark: shaders that stay simple</h3>
+          <p>The GPU's fragment shaders use a <strong>spark subset</strong>: straight-line arithmetic only, no loops. Plasma's effect is written in that subset, compiled to spark at build time, and uploaded through the GPU driver.</p>
+        </div>
+        <div class="principle" style="background:#fdf1d7">
+          <span class="no">TRY IT</span>
+          <h3>Read it, then run it</h3>
+          <p>The snippet below is the <strong>exact preset</strong> from the compile panel. Read the notes, then compile it. Break it on purpose and read the diagnostic.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="a real V-lang excerpt">
+      <div class="sec-head"><span class="no">02</span><h2>A real snippet: <code>fib(10)</code></h2><span class="note">the live preset,<br>unabridged</span></div>
+      <div class="cols-2">
+        <div>
+          <pre class="code-block" aria-label="V-lang fib snippet">const UART_TX: u32 = 0x701000;
+
+fn putc(c: u8) {
+    mmio_write8(UART_TX, c);
+}
+
+fn puts(s: *u8) {
+    var i: u32 = 0;
+    while s[i] != 0 {
+        putc(s[i]);
+        i += 1;
+    }
+}
+
+fn putu(n: i32) {
+    if n &gt;= 10 {
+        putu(n / 10);
+    }
+    putc((n % 10 + 48) as u8);
+}
+
+#[entry]
+fn main() -&gt; i32 {
+    var a: i32 = 0;
+    var b: i32 = 1;
+    for i in 0..10 {
+        let next: i32 = a + b;
+        a = b;
+        b = next;
+    }
+    puts("fib(10)=");
+    putu(a);
+    putc('\n');
+    return 0;
+}</pre>
+          <p class="mono" style="font-size:.74rem;color:var(--dim);margin-top:.8rem">Source: the preset in the compile panel. <a href="index.html#compile">Open it live</a>.</p>
+        </div>
+        <div>
+          <ul class="annotate">
+            <li><strong>A device address is a constant.</strong> <code>UART_TX</code> is the UART transmit register. Writing a byte there prints it. No driver call and no syscall. The memory map is the API here.</li>
+            <li><strong>Strings are <code>*u8</code> and a zero byte.</strong> <code>puts</code> walks the pointer until it meets <code>0</code>. The <code>\0</code> terminator is yours to respect.</li>
+            <li><strong><code>putu</code> recurses before it prints.</strong> It calls itself on <code>n / 10</code> first, so the leading digit prints first. The cast <code>as u8</code> is written out in full. That is Rule 2.</li>
+            <li><strong><code>#[entry]</code> marks the start.</strong> <code>main</code> returns an <code>i32</code> exit status; the halt-mode runtime then halts the machine with that status.</li>
+            <li><strong>What runs is not V-OS.</strong> The host-side Rust compiler, compiled to WebAssembly in your tab, compiles this snippet. It runs as a halt-mode session on the emulated vCPU. <strong>Not inside V-OS.</strong> No kernel, shell, syscall or disk is involved, and nothing is saved.</li>
+          </ul>
+          <div class="callout">
+            <h3>Run it yourself</h3>
+            <p>Try two things. Change the loop bound <code>0..10</code> and watch the output. Or delete a semicolon and read the diagnostic. The generated assembly appears beside the output. <a href="index.html#compile">Open the compile panel</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="language at a glance">
+      <div class="sec-head"><span class="no">03</span><h2>V-lang at a glance</h2><span class="note">the whole contract<br>on one card</span></div>
+      <div class="table-wrap"><table>
+        <tr><th scope="row">Kind</th><td>Strict, C-like <strong>systems language</strong> for the kernel, drivers and apps</td></tr>
+        <tr><th scope="row">Numbers</th><td>32-bit integers only (<code>i32</code> / <code>u32</code> / <code>u8</code>). No floats. No implicit conversions. Casts are explicit.</td></tr>
+        <tr><th scope="row">Data</th><td>Pointers, structs and arrays, declared by the programmer</td></tr>
+        <tr><th scope="row">Machine access</th><td><code>extern</code> builtins for syscalls and MMIO. For example, <code>mmio_write8(0x701000, c)</code> writes to the UART.</td></tr>
+        <tr><th scope="row">Shaders</th><td>Spark subset: straight-line arithmetic for GPU fragment programs, compiled at build time</td></tr>
+        <tr><th scope="row">Output of the compiler</th><td>Assembly for <code>vasm</code>, assembled to a <code>.vbin</code> image and checked by the loader (see <a href="architecture.html">Architecture §04</a>)</td></tr>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap foot-grid">
+      <p>One static page set and one <code>.wasm</code> file. No network requests after load, no third-party scripts, no WASI.</p>
+      <nav aria-label="Footer">
+        <a href="index.html">Machine</a><a href="architecture.html">Architecture</a><a href="programs.html">Programs</a><a href="learn.html">Learn</a><a href="proof.html">Proof</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
