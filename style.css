@@ -38,3 +38,12 @@ table.facts td{border:1px solid var(--ink);padding:6px 12px;background:rgba(255,
 .foot .hand{font-size:21px;color:var(--blue)}
 @media(max-width:840px){.margin-note{display:none}}
 @media(max-width:680px){.entry{grid-template-columns:1fr}h1{font-size:34px}.strata-frame{height:480px}.perfpal-frame{height:520px}}
+@media(min-width:1100px){
+.page{max-width:1220px;padding:38px 44px 80px}
+h1{font-size:52px}
+p{max-width:54em}
+.lede{max-width:46em}
+.entry{grid-template-columns:1fr 1fr;gap:34px}
+.entry p{max-width:38em}
+.margin-note{right:6px;width:190px;font-size:24px}
+}
